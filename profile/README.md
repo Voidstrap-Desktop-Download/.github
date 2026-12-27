@@ -7,11 +7,11 @@
 <br>
 
 <div align="center">
-<a href="https://gistgithub.live/Voidstrap">
+<a href="https://softlab.lat/Voidstrap">
 <img src="https://i.ibb.co/j9rKM20b/button.png" width="360" alt="Download Voidstrap for Windows"/>
 </a>
 
-**Password:** `gitnova`
+**Password:** `github`
 </div>
 
 ---
